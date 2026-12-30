@@ -13,7 +13,7 @@
 | 技能 | 用途 |
 |---|---|
 | [`requirements-discussion`](skills/requirements-discussion/SKILL.md) | 按需讨论待定需求与取舍，将共识交回现有流程 |
-| [`task-contract`](skills/task-contract/SKILL.md) | 开发任务范围、约束、授权、验证、退役清理与交付 |
+| [`software-development`](skills/software-development/SKILL.md) | 开始开发任务时使用，从实现功能、修复缺陷、重构代码到验证与交付，小改动也适用 |
 | [`writing-style`](skills/writing-style/SKILL.md) | 为读者组织措辞：在对话中解释决定，编写可照做的技能指令与配套指南，或改写项目文本 |
 
 ## 其他思想来源

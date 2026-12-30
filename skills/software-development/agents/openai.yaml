@@ -1,0 +1,4 @@
+interface:
+  display_name: "软件开发"
+  short_description: "在授权范围内实现功能、修复缺陷或重构代码，验证并交付改动"
+  default_prompt: "使用 $software-development 完成这项开发任务，遵循项目编码规范和授权范围，核对兼容性，验证并交付改动。"
