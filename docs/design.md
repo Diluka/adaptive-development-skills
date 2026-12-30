@@ -57,7 +57,7 @@
 ## 技能分工
 
 - [`requirements-discussion`](../skills/requirements-discussion/SKILL.md)：按需收敛需求与关键取舍，形成共识与未决点后交回现有流程，规格文档依明确需求生成。
-- [`task-contract`](../skills/task-contract/SKILL.md)：开发任务范围、约束、授权、证据与高代价误判边界。
+- [`software-development`](../skills/software-development/SKILL.md)：开始开发任务时使用，包括需求明确的小改动。按范围、授权和已有证据决定如何实施、验证与交付。
 - [`writing-style`](../skills/writing-style/SKILL.md)：需要为读者组织措辞时使用。在对话或项目文本中写清结论与依据，在技能指令和参考材料中写清行动条件与预期结果。
 
 ## 已知限制
